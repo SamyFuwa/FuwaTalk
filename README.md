@@ -1,4 +1,4 @@
-<p align="center"><img src="media/hero.jpg" alt="FuwaTalk VR, a free voice translator for VRChat" width="820"></p>
+<p align="center"><a href="https://www.youtube.com/watch?v=i0Aq0KlOXI4"><img src="media/youtube_en.jpg" alt="FuwaTalk VR, a free voice translator for VRChat" width="820"></a></p>
 
 <h1 align="center">FuwaTalk VR</h1>
 
@@ -19,7 +19,7 @@ Voice translator and anime-style subtitles for VRChat. The translation runs on y
 > If it helps you, you can support it on **[Ko-fi](https://ko-fi.com/lucyloverkiss)** 💗 (my commissions are open there too).
 
 <p align="center"><img src="media/preview.gif" alt="Anime-style subtitles in VRChat" width="640"><br>
-<a href="https://github.com/SamyFuwa/FuwaTalk/raw/main/media/trailer_en.mp4"><b>▶ Trailer (1:14, MP4 · 10 MB)</b></a></p>
+<a href="https://www.youtube.com/watch?v=i0Aq0KlOXI4"><b>▶ Watch the trailer on YouTube</b></a></p>
 
 ## See it in action
 

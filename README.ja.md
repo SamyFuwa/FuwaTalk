@@ -1,4 +1,4 @@
-<p align="center"><img src="media/hero.jpg" alt="FuwaTalk VR:VRChat用の無料音声翻訳" width="820"></p>
+<p align="center"><a href="https://www.youtube.com/watch?v=tqc4WLC9RxE"><img src="media/youtube_ja.jpg" alt="FuwaTalk VR:VRChat用の無料音声翻訳" width="820"></a></p>
 
 <h1 align="center">FuwaTalk VR</h1>
 
@@ -19,7 +19,7 @@ VRChat用の音声翻訳・アニメ風字幕アプリです。翻訳は自分�
 > 役に立ったら、**[Ko-fi](https://ko-fi.com/lucyloverkiss)** で応援してください💗(コミッションもKo-fiで受付中です)。
 
 <p align="center"><img src="media/preview.gif" alt="VRChatでのアニメ風字幕" width="640"><br>
-<a href="https://github.com/SamyFuwa/FuwaTalk/raw/main/media/trailer_ja.mp4"><b>▶ トレーラー(1:14・MP4・10 MB)</b></a></p>
+<a href="https://www.youtube.com/watch?v=tqc4WLC9RxE"><b>▶ YouTubeでトレーラーを見る</b></a></p>
 
 ## 動いているところ
 
