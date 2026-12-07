@@ -1,6 +1,14 @@
-# FuwaTalk VR
+<p align="center"><img src="media/hero.jpg" alt="FuwaTalk VR:VRChat用の無料音声翻訳" width="820"></p>
 
-[English](README.md) | **日本語**
+<h1 align="center">FuwaTalk VR</h1>
+
+<p align="center">
+  <a href="https://github.com/SamyFuwa/FuwaTalk/releases/latest"><img src="https://img.shields.io/github/v/release/SamyFuwa/FuwaTalk?label=%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89&style=for-the-badge&color=f6a6d8" alt="ダウンロード"></a>
+  <a href="https://discord.gg/5HaqH2f7jj"><img src="https://img.shields.io/badge/Discord-join-8aa8ff?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://ko-fi.com/lucyloverkiss"><img src="https://img.shields.io/badge/Ko--fi-support-ff8fb1?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi"></a>
+</p>
+
+<p align="center"><a href="README.md">English</a> | <b>日本語</b></p>
 
 VRChat用の音声翻訳・アニメ風字幕アプリです。翻訳は自分のPC上で行われます。
 
@@ -9,6 +17,19 @@ VRChat用の音声翻訳・アニメ風字幕アプリです。翻訳は自分�
 
 > **誰でも無料で使えます。** FuwaTalkは、Samyが空いた時間に作っている個人の非営利プロジェクトです。キーは不要です。
 > 役に立ったら、**[Ko-fi](https://ko-fi.com/lucyloverkiss)** で応援してください💗(コミッションもKo-fiで受付中です)。
+
+<p align="center"><img src="media/preview.gif" alt="VRChatでのアニメ風字幕" width="640"><br>
+<a href="media/trailer_ja.mp4"><b>▶ トレーラーを見る(1:14)</b></a></p>
+
+## 動いているところ
+
+| | |
+|:---:|:---:|
+| <img src="media/subtitles.jpg" alt="アニメ風字幕" width="400"><br>**VRの中に字幕**、声ごとに色分け | <img src="media/voice.jpg" alt="自然な声" width="400"><br>**自然な声**で翻訳を読み上げ |
+| <img src="media/typing.jpg" alt="タイピングモード" width="400"><br>**話せなくても、書けば伝わる** | <img src="media/vr.jpg" alt="手首メニューとレンズ" width="400"><br>**VRのために:** 手首メニューと看板を訳すレンズ |
+
+<p align="center"><img src="media/wrist_menu.png" alt="VRの手首メニュー" width="420">&nbsp;&nbsp;<img src="media/desktop_subtitles.png" alt="デスクトップの字幕" width="420"><br>
+<sub>VRの手首メニュー ・ デスクトップでプレイするときの画面の字幕</sub></p>
 
 ## ダウンロードの前に
 
@@ -90,6 +111,21 @@ VRChatはプレイヤーの位置を共有しないため、距離は音量、�
 - **一時停止:** ビデオメモリを解放します。この機能はオフにできます。
 - **Discord:** フレンドに、FuwaTalkを使っていること(ロゴと使用時間)が表示されます。話した内容は表示されません。オフにできます。
 - **更新:** 新しいバージョンをお知らせし、確認してからインストールします。ダウンロードが途中で切れても、続きから再開します。
+
+## スクリーンショット
+
+<details open>
+<summary>アプリの画面(画像をクリックすると大きく表示されます)</summary>
+
+| | |
+|:---:|:---:|
+| <img src="media/app_home.png" alt="ホーム" width="420"><br>ホーム | <img src="media/app_speak.png" alt="話す・入力" width="420"><br>話す・入力 |
+| <img src="media/app_voice.png" alt="声(TTS)" width="420"><br>声(TTS) | <img src="media/app_subtitles.png" alt="字幕" width="420"><br>字幕 |
+| <img src="media/app_lens.png" alt="レンズ" width="420"><br>レンズ | <img src="media/app_settings.png" alt="設定" width="420"><br>設定 |
+
+<sub>画面は英語表示です。アプリは日本語でも使えます。</sub>
+
+</details>
 
 ## ホットキー
 

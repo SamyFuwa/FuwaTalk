@@ -1,6 +1,14 @@
-# FuwaTalk VR
+<p align="center"><img src="media/hero.jpg" alt="FuwaTalk VR, a free voice translator for VRChat" width="820"></p>
 
-**English** | [日本語](README.ja.md)
+<h1 align="center">FuwaTalk VR</h1>
+
+<p align="center">
+  <a href="https://github.com/SamyFuwa/FuwaTalk/releases/latest"><img src="https://img.shields.io/github/v/release/SamyFuwa/FuwaTalk?label=Download&style=for-the-badge&color=f6a6d8" alt="Download"></a>
+  <a href="https://discord.gg/5HaqH2f7jj"><img src="https://img.shields.io/badge/Discord-join-8aa8ff?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://ko-fi.com/lucyloverkiss"><img src="https://img.shields.io/badge/Ko--fi-support-ff8fb1?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi"></a>
+</p>
+
+<p align="center"><b>English</b> | <a href="README.ja.md">日本語</a></p>
 
 Voice translator and anime-style subtitles for VRChat. The translation runs on your own PC.
 
@@ -9,6 +17,19 @@ Voice translator and anime-style subtitles for VRChat. The translation runs on y
 
 > **Free for everyone.** FuwaTalk is a personal, non-commercial project made by Samy in her free time. No key needed.
 > If it helps you, you can support it on **[Ko-fi](https://ko-fi.com/lucyloverkiss)** 💗 (my commissions are open there too).
+
+<p align="center"><img src="media/preview.gif" alt="Anime-style subtitles in VRChat" width="640"><br>
+<a href="media/trailer_en.mp4"><b>▶ Watch the trailer (1:14)</b></a></p>
+
+## See it in action
+
+| | |
+|:---:|:---:|
+| <img src="media/subtitles.jpg" alt="Anime-style subtitles" width="400"><br>**Subtitles in your headset**, a colour for each voice | <img src="media/voice.jpg" alt="Natural voice" width="400"><br>**A natural voice** says your translation out loud |
+| <img src="media/typing.jpg" alt="Typing mode" width="400"><br>**Can't speak? Just type.** It's said for you, translated | <img src="media/vr.jpg" alt="Wrist menu and Lens" width="400"><br>**Built for VR:** wrist menu and a Lens for signs |
+
+<p align="center"><img src="media/wrist_menu.png" alt="FuwaTalk wrist menu in VR" width="420">&nbsp;&nbsp;<img src="media/desktop_subtitles.png" alt="Subtitles on desktop" width="420"><br>
+<sub>The wrist menu in VR · subtitles on your screen when you play on desktop</sub></p>
 
 ## Before you download
 
@@ -90,6 +111,19 @@ VRChat does not share player positions, so closeness is *estimated* from volume,
 - **Pause:** frees the video memory. You can turn this off.
 - **Discord:** your friends see that you use FuwaTalk, with the logo and how long you have been using it. Never what you say. You can turn it off.
 - **Updates:** tells you when there is a new version and asks before installing it. If a download is cut off, it continues where it stopped.
+
+## Screenshots
+
+<details open>
+<summary>The app (click a picture to see it full size)</summary>
+
+| | |
+|:---:|:---:|
+| <img src="media/app_home.png" alt="Home" width="420"><br>Home | <img src="media/app_speak.png" alt="Speak and type" width="420"><br>Speak and type |
+| <img src="media/app_voice.png" alt="Voice (TTS)" width="420"><br>Voice (TTS) | <img src="media/app_subtitles.png" alt="Subtitles" width="420"><br>Subtitles |
+| <img src="media/app_lens.png" alt="Lens" width="420"><br>Lens | <img src="media/app_settings.png" alt="Settings" width="420"><br>Settings |
+
+</details>
 
 ## Hotkeys
 
