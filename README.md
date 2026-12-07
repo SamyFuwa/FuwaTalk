@@ -13,7 +13,7 @@ Voice translator and anime-style subtitles for VRChat. The translation runs on y
 ## Before you download
 
 - **Languages it can translate right now:** English, Spanish, Japanese, French, Portuguese, Italian, German, Korean, Chinese and Russian.
-- **The app and the installer open in the language of your Windows** if it is English, Spanish or Japanese, and in English otherwise. You can change the app with the selector at the bottom left.
+- **The app comes in English by default.** At the start of the installer you can choose English, Español or 日本語, and you can change it later with the selector at the bottom left of the app.
 - Windows 10 (version 2004) or later, 64-bit.
 - An NVIDIA graphics card is recommended. AMD and Intel cards use DirectML, which has not been tested on a real AMD card yet. It also works without a graphics card, but slowly.
 - Between about 1 and 7 GB of AI models are downloaded once, depending on the performance mode you choose.
