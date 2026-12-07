@@ -19,7 +19,7 @@ Voice translator and anime-style subtitles for VRChat. The translation runs on y
 > If it helps you, you can support it on **[Ko-fi](https://ko-fi.com/lucyloverkiss)** 💗 (my commissions are open there too).
 
 <p align="center"><img src="media/preview.gif" alt="Anime-style subtitles in VRChat" width="640"><br>
-<a href="media/trailer_en.mp4"><b>▶ Watch the trailer (1:14)</b></a></p>
+<a href="https://github.com/SamyFuwa/FuwaTalk/raw/main/media/trailer_en.mp4"><b>▶ Trailer (1:14, MP4 · 10 MB)</b></a></p>
 
 ## See it in action
 
